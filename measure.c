@@ -40,6 +40,7 @@ bool is_even(int n) {
         return true;
     }
     return false;
+}
 
 double celsius_to_fahrenheit(double c) {
 	return c * 9.0 / 5.0 + 32.0;
@@ -69,6 +70,6 @@ int box_volume(int length, int width, int height) {
 
 void print_rectangle(int length, int width) {
     printf("Rectangle %d x %d\n", length, width);
-    printf("Area: %d\n", rectangle_area(length, height));
+    printf("Area: %d\n", rectangle_area(length, width));
     printf("Perimiter: %d\n", rectangle_perimeter(length, width));
 }
